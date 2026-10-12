@@ -1,5 +1,3 @@
-# Compose Multiplatform: Fixing TextField Cursor Reset and Lag in Dialogs
-
 This wiki page documents the technical investigation, root cause, and architectural resolution for text input lag and cursor reset issues in Compose Multiplatform dialogs (Issue #83).
 
 ---
